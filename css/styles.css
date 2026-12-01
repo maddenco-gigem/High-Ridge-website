@@ -1065,39 +1065,6 @@ p:last-child {
   );
 }
 
-/* Responsive Hero Backgrounds */
-.hero--home {
-  background-image: url('../images/hero-bg-1920.webp');
-}
-
-@media (max-width: 1200px) {
-  .hero--home {
-    background-image: url('../images/hero-bg-1200.webp');
-  }
-}
-
-@media (max-width: 768px) {
-  .hero--home {
-    background-image: url('../images/hero-bg-768.webp');
-  }
-}
-
-.hero--about {
-  background-image: url('../images/about-hero-1920.webp');
-}
-
-@media (max-width: 1200px) {
-  .hero--about {
-    background-image: url('../images/about-hero-1200.webp');
-  }
-}
-
-@media (max-width: 768px) {
-  .hero--about {
-    background-image: url('../images/about-hero-768.webp');
-  }
-}
-
 .hero-content {
   position: relative;
   z-index: 1;

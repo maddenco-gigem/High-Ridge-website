@@ -16,12 +16,39 @@
   to = "/"
   status = 301
 
-# Csenge disclosure links -> netlify/functions/csenge-doc.js (sends the visitor to the
-# PDF if Csenge still serves it, otherwise to https://csenge.com/disclosures/).
+# Csenge disclosure links. The site links to /csenge/<doc>; this is the ONE place the
+# real Csenge PDF URLs live. When Csenge publishes new versions (their 2025 URLs started
+# redirecting to hesssegal.com on 2026-11-30), update these four lines - current files
+# are listed on https://csenge.com/disclosures/. Checked daily from Kyle's Dell
+# (OnWave-Lab tools/monitoring/hra-csenge-docs-check.sh, probe hra-csenge-docs).
 [[redirects]]
-  from = "/csenge/:doc"
-  to = "/.netlify/functions/csenge-doc?doc=:doc"
-  status = 200
+  from = "/csenge/privacy"
+  to = "https://csenge.com/wp-content/uploads/2025/05/Privacy-Policy-2026.pdf"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/csenge/form-crs"
+  to = "https://csenge.com/wp-content/uploads/2025/05/Form-CRS-2026.pdf"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/csenge/adv-2a"
+  to = "https://csenge.com/wp-content/uploads/2025/05/CAG-ADV-2A-2026.pdf"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/csenge/wrap-brochure"
+  to = "https://csenge.com/wp-content/uploads/2025/05/Wrap-Brochure-2026.pdf"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/csenge/*"
+  to = "https://csenge.com/disclosures/"
+  status = 302
   force = true
 
 # --- Keep internal files off the public site -------------------------------
