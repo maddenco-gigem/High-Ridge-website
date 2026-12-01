@@ -832,7 +832,7 @@ function initPortalRedirect() {
     overlay.className = 'portal-redirect-overlay';
     overlay.innerHTML =
       '<div class="portal-redirect-content">' +
-        '<img src="/images/logo.webp" alt="High Ridge Advisory" class="portal-redirect-logo">' +
+        '<img src="/images/logo-200.webp" alt="High Ridge Advisory" class="portal-redirect-logo">' +
         '<h2 class="portal-redirect-title">Redirecting to ' + platformName + '</h2>' +
         '<div class="portal-redirect-dots"><span></span><span></span><span></span></div>' +
         '<div class="portal-redirect-badge">' +

@@ -514,6 +514,7 @@ p:last-child {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: var(--space-8); /* keep "Home" off the logo on desktop */
   height: 100%;
   max-width: var(--container-max);
   margin: 0 auto;
@@ -546,6 +547,13 @@ p:last-child {
   display: flex;
   align-items: center;
   gap: var(--space-8);
+}
+
+/* Smaller desktop screens: tighten the menu so the logo keeps its gap and
+   "Book a Meeting" stays on screen (it was clipped at 1280px wide). */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .nav-container { gap: var(--space-6); }
+  .nav-menu { gap: var(--space-5); }
 }
 
 .nav-link {

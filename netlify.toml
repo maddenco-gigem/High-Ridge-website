@@ -16,6 +16,14 @@
   to = "/"
   status = 301
 
+# Csenge disclosure links -> netlify/functions/csenge-doc.js (sends the visitor to the
+# PDF if Csenge still serves it, otherwise to https://csenge.com/disclosures/).
+[[redirects]]
+  from = "/csenge/:doc"
+  to = "/.netlify/functions/csenge-doc?doc=:doc"
+  status = 200
+  force = true
+
 # --- Keep internal files off the public site -------------------------------
 # publish = "." serves the WHOLE repo. Verified live 2026-08-08: /CLAUDE.md,
 # /claude.md, /README.md, /ActivityWatch-Setup.md, /quickstart-guide.md and
