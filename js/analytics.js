@@ -158,7 +158,7 @@ function buildCookieUI() {
     '<div class="cookie-panel-actions">' +
       '<button type="button" class="cookie-btn cookie-btn-primary" id="cookieSave">Save preferences</button>' +
     '</div>' +
-    '<a class="cookie-panel-link" href="https://csenge.com/wp-content/uploads/2025/05/Privacy-Policy-2025.pdf" target="_blank" rel="noopener noreferrer">Privacy Policy</a>';
+    '<a class="cookie-panel-link" href="https://csenge.com/wp-content/uploads/2022/04/Csenge-Advisory-Group-Privacy-Policy-December-2021.pdf" target="_blank" rel="noopener noreferrer">Privacy Policy</a>';
   document.body.appendChild(panel);
 
   // Wire interactions
